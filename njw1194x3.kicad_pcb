@@ -75058,6 +75058,41 @@
 		)
 	)
 	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu")
+		(uuid "3607f45c-0c1d-4178-b4bb-a72d5a9b25ad")
+		(name "auto-placement-area-/njw1194x2/")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled yes)
+			(sheetname "/njw1194x2/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 128.47313 87.066) (xy 128.47313 70.535) (xy 145.77175 70.535) (xy 145.77175 77.774) (xy 154.91575 77.774)
+				(xy 154.91575 104.431) (xy 153.87575 104.431) (xy 153.87575 108.051) (xy 130.13025 108.051) (xy 130.13025 104.431)
+				(xy 128.54375 104.431) (xy 128.54375 94.116) (xy 128.47313 94.116)
+			)
+		)
+	)
+	(zone
 		(net 1)
 		(net_name "GND")
 		(layers "F.Cu" "B.Cu")
@@ -75097,6 +75132,76 @@
 		(polygon
 			(pts
 				(xy 97.89038 70.469) (xy 124.343 70.469) (xy 124.333 108.051) (xy 97.927 107.985)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu")
+		(uuid "b8381cb8-0c37-476d-97e8-6e82f17c51ee")
+		(name "auto-placement-area-/njw1194x1/")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled yes)
+			(sheetname "/njw1194x1/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 97.89038 87) (xy 97.89038 70.469) (xy 115.189 70.469) (xy 115.189 77.708) (xy 124.333 77.708)
+				(xy 124.333 104.365) (xy 123.293 104.365) (xy 123.293 107.985) (xy 99.5475 107.985) (xy 99.5475 104.365)
+				(xy 97.961 104.365) (xy 97.961 94.05) (xy 97.89038 94.05)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu")
+		(uuid "d65a0bfd-43c9-4c14-bad6-e04eeca3c80d")
+		(name "auto-placement-area-/njw1194x3/")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled yes)
+			(sheetname "/njw1194x3/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 159.05588 87.066) (xy 159.05588 70.535) (xy 176.3545 70.535) (xy 176.3545 77.774) (xy 185.4985 77.774)
+				(xy 185.4985 104.431) (xy 184.4585 104.431) (xy 184.4585 108.051) (xy 160.713 108.051) (xy 160.713 104.431)
+				(xy 159.1265 104.431) (xy 159.1265 94.116) (xy 159.05588 94.116)
 			)
 		)
 	)
@@ -80954,111 +81059,6 @@
 				(xy 107.330739 71.1635) (xy 107.262608 71.173426) (xy 107.157514 71.224803) (xy 107.074803 71.307514)
 				(xy 107.023426 71.412608) (xy 107.0135 71.480739) (xy 86.8985 71.480739) (xy 86.8985 70.7665) (xy 86.918185 70.699461)
 				(xy 86.970989 70.653706) (xy 87.0225 70.6425) (xy 185.7735 70.6425)
-			)
-		)
-	)
-	(zone
-		(net 0)
-		(net_name "")
-		(layers "F.Cu" "B.Cu")
-		(uuid "3607f45c-0c1d-4178-b4bb-a72d5a9b25ad")
-		(name "auto-placement-area-/njw1194x2/")
-		(hatch none 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(keepout
-			(tracks allowed)
-			(vias allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled yes)
-			(sheetname "/njw1194x2/")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 128.47313 87.066) (xy 128.47313 70.535) (xy 145.77175 70.535) (xy 145.77175 77.774) (xy 154.91575 77.774)
-				(xy 154.91575 104.431) (xy 153.87575 104.431) (xy 153.87575 108.051) (xy 130.13025 108.051) (xy 130.13025 104.431)
-				(xy 128.54375 104.431) (xy 128.54375 94.116) (xy 128.47313 94.116)
-			)
-		)
-	)
-	(zone
-		(net 0)
-		(net_name "")
-		(layers "F.Cu" "B.Cu")
-		(uuid "b8381cb8-0c37-476d-97e8-6e82f17c51ee")
-		(name "auto-placement-area-/njw1194x1/")
-		(hatch none 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(keepout
-			(tracks allowed)
-			(vias allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled yes)
-			(sheetname "/njw1194x1/")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 97.89038 87) (xy 97.89038 70.469) (xy 115.189 70.469) (xy 115.189 77.708) (xy 124.333 77.708)
-				(xy 124.333 104.365) (xy 123.293 104.365) (xy 123.293 107.985) (xy 99.5475 107.985) (xy 99.5475 104.365)
-				(xy 97.961 104.365) (xy 97.961 94.05) (xy 97.89038 94.05)
-			)
-		)
-	)
-	(zone
-		(net 0)
-		(net_name "")
-		(layers "F.Cu" "B.Cu")
-		(uuid "d65a0bfd-43c9-4c14-bad6-e04eeca3c80d")
-		(name "auto-placement-area-/njw1194x3/")
-		(hatch none 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(keepout
-			(tracks allowed)
-			(vias allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled yes)
-			(sheetname "/njw1194x3/")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 159.05588 87.066) (xy 159.05588 70.535) (xy 176.3545 70.535) (xy 176.3545 77.774) (xy 185.4985 77.774)
-				(xy 185.4985 104.431) (xy 184.4585 104.431) (xy 184.4585 108.051) (xy 160.713 108.051) (xy 160.713 104.431)
-				(xy 159.1265 104.431) (xy 159.1265 94.116) (xy 159.05588 94.116)
 			)
 		)
 	)
